@@ -1,0 +1,46 @@
+# Python cache and bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+tfenv/
+.venv/
+env/
+ENV/
+
+# Environment and local config
+.env
+.env.*
+.python-version
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Test and tool caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# IDE files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Flask-generated runtime files
+static/uploads/
+static/results/
+
+# ML artifacts
+*.keras
+*.h5
+*.hdf5
+*.ckpt
+*.pb
